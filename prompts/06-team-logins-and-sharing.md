@@ -1,8 +1,8 @@
-# Tutorial 07: Set Up Team Logins and Client Sharing
+# Tutorial 06: Set Up Team Logins and Client Sharing
 
 This prompt gives every company in WorkGetsDone an owner and two sample teammates, so each person signed in sees only their own clients, with company sharing for the admin — then three rounds of fixes close the gaps a side-by-side test turned up.
 
-It continues the app from [Tutorial 06](06-your-brand.md), in the same assistant session. Paste this prompt:
+It continues the app from [Tutorial 05](05-your-brand.md), in the same assistant session. Paste this prompt:
 
 ```text
 WorkGetsDone looks like ours now. Next, my team. Right now everyone who signs in sees every client. I want each person to see only their own.

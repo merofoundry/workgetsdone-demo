@@ -1,8 +1,8 @@
-# Tutorial 06: Make Your App Look Like Your Company
+# Tutorial 05: Make Your App Look Like Your Company
 
 This prompt gives WorkGetsDone its own look — a navy header with the name, teal buttons and links, an off-white background and one font on every page — then fixes button contrast and two display bugs through a round of testing with sample records.
 
-It continues the app from [Tutorial 05](05-live-client-pages.md), in the same assistant session. Paste this prompt:
+It continues the app from [Tutorial 04](04-live-client-pages.md), in the same assistant session. Paste this prompt:
 
 ```text
 WorkGetsDone has pages for everything now, linked together, and they update by themselves. Two things are left before I show it to the team.
